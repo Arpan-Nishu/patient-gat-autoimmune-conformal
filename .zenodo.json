@@ -1,0 +1,22 @@
+{
+  "title": "Patient-GAT Autoimmune & Conformal Prediction Benchmarks (NCBI GEO + PhysioNet MIT-BIH)",
+  "upload_type": "software",
+  "description": "Reproducible zero-leakage validation across five real public human Rheumatoid Arthritis NCBI GEO cohorts (n = 1,146 samples) and six PhysioNet MIT-BIH Arrhythmia Database records (12,502 annotated heartbeats) with inductive PyTorch Patient-GAT and Split-Conformal calibration.",
+  "creators": [
+    {
+      "name": "Nishu, Arpan",
+      "affiliation": "Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India"
+    }
+  ],
+  "keywords": [
+    "rheumatoid-arthritis",
+    "transcriptomics",
+    "ncbi-geo",
+    "physionet",
+    "conformal-prediction",
+    "graph-attention",
+    "reproducible-research"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

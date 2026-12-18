@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install CI verification packages
+        run: python3 -m pip install --upgrade pip pyyaml
+
+      - name: Run repository verification test
+        run: python3 tests/run_ci_test.py
+
+      - name: Validate YAML manifests
+        run: |
+          python3 -c "import yaml; yaml.safe_load(open('.github/workflows/ci.yml')); yaml.safe_load(open('CITATION.cff')); print('YAML_OK')"

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below."
+type: software
+title: "Patient-GAT Autoimmune & Conformal Prediction Benchmarks (NCBI GEO + PhysioNet MIT-BIH)"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Nishu
+    given-names: Arpan
+    affiliation: "Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India"
+    email: n.arpan@iitg.ac.in
+abstract: "Reproducible zero-leakage validation across five real public human Rheumatoid Arthritis NCBI GEO cohorts (n = 1,146 samples) and six PhysioNet MIT-BIH Arrhythmia Database records (12,502 annotated heartbeats) with inductive PyTorch Patient-GAT and Split-Conformal calibration."
+keywords:
+  - rheumatoid-arthritis
+  - transcriptomics
+  - ncbi-geo
+  - physionet
+  - conformal-prediction
+  - graph-attention
+  - reproducible-research

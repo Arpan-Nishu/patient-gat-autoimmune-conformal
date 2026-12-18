@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.gz
+*.dat
+*.atr
+*.hea
+*.log
+.DS_Store
+outputs/
+class_A_public_archive/
+bench_out/
