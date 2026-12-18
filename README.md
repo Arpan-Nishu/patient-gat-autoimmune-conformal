@@ -1,8 +1,8 @@
 # Patient-GAT Autoimmune & Conformal Prediction Benchmarks (`Class [A]`)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-1B365D.svg)](LICENSE)
-[![CI](https://github.com/arpannishu/patient-gat-autoimmune-conformal/actions/workflows/ci.yml/badge.svg)](https://github.com/arpannishu/patient-gat-autoimmune-conformal/actions/workflows/ci.yml)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arpannishu/patient-gat-autoimmune-conformal/blob/main/notebooks/01_Real_Human_GEO_and_MITBIH_PatientGAT_Colab.ipynb)
+[![CI](https://github.com/Arpan-Nishu/patient-gat-autoimmune-conformal/actions/workflows/ci.yml/badge.svg)](https://github.com/Arpan-Nishu/patient-gat-autoimmune-conformal/actions/workflows/ci.yml)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Arpan-Nishu/patient-gat-autoimmune-conformal/blob/main/notebooks/01_Real_Human_GEO_and_MITBIH_PatientGAT_Colab.ipynb)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-pending%20v1.0.0-475569.svg)](.zenodo.json)
 
 End-to-end download, SHA-256 verification, leakage-free validation, inductive PyTorch `Patient-GAT` modeling, and Split-Conformal calibration (`alpha = 0.10`) across **public de-identified human datasets (`Class [A]`)**:
