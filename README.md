@@ -15,7 +15,10 @@ End-to-end download, SHA-256 verification, leakage-free validation, inductive Py
 |---|---|---|
 | `GSE93272` (whole-blood RA vs HC) | `Patient-GAT` AUROC `0.9453`, `90.91%` coverage | Held-out Split-Conformal |
 | `GSE55235 / GSE55457 / GSE77298` (synovial) | `Patient-GAT` AUROC `0.9375–1.0000` | Multi-center synovial tissue |
-| `GSE45291` (`RA vs HC` `n=513`, `RA vs SLE` `n=785`) | AUROC `0.9999` / `1.0000`, `91.08%` coverage | **Explicit batch-effect caveat:** harmonize before clinical claims |
+| `GSE45291` (`RA vs HC` `n=513`, `RA vs SLE` `n=785`) | Within-cohort AUROC `0.9999` / `1.0000`, `91.08%` coverage | **Explicit batch-effect caveat:** see cross-platform LOCO below |
+| **Multi-Center Synovial LOCO** (`22,277` shared probes, `n=66`) | **Rank-quantile mean AUROC `0.9723`** vs `0.9459` raw (`GSE55235` `1.0000`, `GSE55457` `0.9615`, `GSE77298` `0.9554`) | Zero-leakage per-patient rank scaling (`06_Cross_Cohort_Rank_Harmonized_LOCO_Validation.py`) |
+| **Whole-Blood `GPL570 ↔ GPL13158`** (`54,613` probes, `n=788`) | Raw mean AUROC `0.4684` vs rank `0.5327` (`GSE93272→GSE45291`: `0.2063` raw / `0.5880` rank) | **Honest finding:** direct cross-platform blood transfer requires explicit domain adaptation |
+| **Unified 5-Cohort LOCO** (`22,215` probes, `n=854`) | Raw mean AUROC **`0.8930`** vs global rank `0.6054` | Tissue-specific harmonization outperforms global rank-scaling across blood + synovium |
 | PhysioNet MIT-BIH (`6` records, `12,502` beats) | `+0.356` bpm bias, `0.700` bpm MAE, `0.9973` LORO AUROC | Leave-one-record-out |
 
 ## Quick Start
@@ -23,6 +26,7 @@ End-to-end download, SHA-256 verification, leakage-free validation, inductive Py
 python3 tests/run_ci_test.py
 python3 datasets/download_class_A_datasets_sha256.py --out datasets/class_A_public_archive
 python3 models/02_Patient_SNF_GAT_Conformal_Engine.py
+python3 models/06_Cross_Cohort_Rank_Harmonized_LOCO_Validation.py
 ```
 
 ## Citation & License
